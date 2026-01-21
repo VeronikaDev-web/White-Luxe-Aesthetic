@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aesthetics Cosmetics – Beauty Studio</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+    body {
+        margin: 0;
+        font-family: 'Inter', sans-serif;
+        background: #ffffff;
+        color: #000;
+    }
+
+    header {
+        padding: 25px 60px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid #eee;
+    }
+
+    .logo {
+        font-family: 'Playfair Display', serif;
+        font-size: 28px;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+    }
+
+    nav a {
+        margin-left: 25px;
+        text-decoration: none;
+        color: #000;
+        font-weight: 400;
+        transition: 0.2s;
+    }
+    nav a:hover { opacity: 0.6; }
+
+    .hero {
+        display: flex;
+        padding: 80px 60px;
+        gap: 60px;
+        align-items: center;
+    }
+
+    .hero img {
+        width: 45%;
+        border-radius: 12px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    .hero-text h1 {
+        font-family: 'Playfair Display', serif;
+        font-size: 54px;
+        margin: 0;
+        line-height: 1.1;
+    }
+
+    .hero-text p {
+        margin-top: 20px;
+        font-size: 18px;
+        max-width: 450px;
+        color: #444;
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 25px;
+        padding: 14px 32px;
+        background: #000;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 4px;
+        transition: 0.3s;
+    }
+    .btn:hover { background: #333; }
+
+    .section {
+        padding: 80px 60px;
+    }
+    .section h2 {
+        font-family: 'Playfair Display', serif;
+        font-size: 42px;
+        margin-bottom: 40px;
+    }
+
+    .services {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px;
+    }
+
+    .card {
+        padding: 20px;
+        border: 1px solid #eee;
+        border-radius: 10px;
+        transition: 0.3s;
+    }
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    .card img {
+        width: 100%;
+        border-radius: 8px;
+        margin-bottom: 15px;
+    }
+
+    footer {
+        background: #000;
+        color: #fff;
+        padding: 40px 60px;
+        margin-top: 60px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Aesthetics Cosmetics</div>
+    <nav>
+        <a href="#">Usługi</a>
+        <a href="#">Cennik</a>
+        <a href="#">Galeria</a>
+        <a href="#">Kontakt</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <img src="img/hero.jpg" alt="Studio Beauty">
+    <div class="hero-text">
+        <h1>Premium Beauty Studio w Łodzi</h1>
+        <p>Stylizacja rzęs, paznokci i zabiegi pielęgnacyjne wykonane z precyzją i dbałością o detale. Tworzymy naturalne, estetyczne efekty.</p>
+        <a href="#" class="btn">Umów wizytę</a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Nasze Usługi</h2>
+    <div class="services">
+        <div class="card">
+            <img src="img/lips.jpg">
+            <h3>Modelowanie ust</h3>
+            <p>Naturalny efekt, piękny kontur i pełniejszy wygląd.</p>
+        </div>
+
+        <div class="card">
+            <img src="img/lashes.jpg">
+            <h3>Stylizacja rzęs</h3>
+            <p>Metoda 1:1, light volume, mega volume – dopasowane do Twojej urody.</p>
+        </div>
+
+        <div class="card">
+            <img src="img/nails.jpg">
+            <h3>Paznokcie</h3>
+            <p>Manicure hybrydowy, przedłużanie, estetyczne zdobienia.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 Aesthetics Cosmetics — Łódź Centrum
+</footer>
+
+</body>
+</html>
